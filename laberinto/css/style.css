@@ -1,0 +1,178 @@
+*
+header{
+    color:#fdfeff;
+    font-family:"Times new Roman";
+    font-size: xx-large;
+    font-weight: bolder;
+    margin-right: 175px;
+    margin-left: 175px;
+    padding-top: 50px;
+    padding-bottom: 5px;
+    background: black;
+}
+
+h6{
+    padding-top: 0px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+
+h9{
+    padding-top: 0px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    color: #fac263;
+}
+
+p{
+
+    color: #000000;;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    padding-top: 30px;
+    padding-bottom: 40px;
+    margin-left: 175px;
+    margin-right: 175px;
+    background-color: white;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    z-index: 2;
+}
+
+
+.contenedor-img {
+    position: relative;
+    width: 100%;
+}
+
+.imagen {
+    width: 100%;
+    display: block;
+    margin-left: -10px;
+    margin-right: -10px;
+}
+
+.degradado {
+    position: absolute;
+    top: -20%;
+    left: 0;
+    right: 0;
+    bottom: -140%;
+    background: linear-gradient(to bottom, rgba(0,0,0,0), rgba(0,0,0,0.9));
+    z-index: -1; 
+}
+
+
+
+body{
+    height: 100vh;
+    background: linear-gradient(
+        to right, 
+        #fac263 0%,          
+        #fac263 calc(50% - 553px),
+
+        #2d435b calc(50% + 553px), 
+        #2d435b 100%
+    );
+    margin-top: 0px;
+    margin-bottom: 100px;
+}
+
+.contenedor{
+    background-color: black;
+    margin-top: -50px;
+    margin-left: -10px;
+    margin-right: -10px;
+    padding-top: 20px;
+}
+
+/*SECCIÓN II*/
+
+h1 {
+    color: #fcf3c8;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: 100;
+}
+
+* {
+    margin-left: 0;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+/* FONDO GENERAL */
+body {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    }
+
+/* SECCIÓN */
+.seccion-texto {
+    height: 100vh;
+    background: linear-gradient(
+        to right, 
+        #78141e 0%,          
+        #78141e
+        calc(50% - 150px),
+
+        #96581c calc(50% + 150px), 
+        #96581c 100%
+    );
+    margin-top: -10px;
+    margin-bottom: -10px;
+    margin-left: 0px;
+    padding: 10px 0%;
+    padding-top: 100px;
+    text-align: center;
+    justify-content: center; 
+}  
+
+/* CONTENIDO */
+.contenido {
+    max-width: 1000px;
+    margin: 0 auto;
+    text-align: center; 
+    align-items: center;
+    
+}
+
+/* TEXTO */
+.contenido p {
+    font-size: 20px;
+    line-height: 1.6;
+    color: #ffffff;
+    background: #000000;
+    margin: -20px -10px -20px -10px;
+    padding: 20px 30px 30px 30px;
+    display: flex;
+    gap: 100px;
+    align-items: center;
+}
+
+
+/*SECCIÓN III*/
+
+
+.hero {
+    height: 100vh;
+    background: url('https://mejorconsalud.as.com/wp-content/uploads/2017/02/desesperado2.jpg') center/cover no-repeat;
+    position: relative;
+}
+
+
+.overlay {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: #00000099;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-left: 10%;
+    
+}
+
+h4 {
+color: white;
+font-family: Verdana, Geneva, Tahoma, sans-serif;
+
+}
+
+
